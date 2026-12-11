@@ -1,0 +1,19 @@
+/* 
+{
+  "email": "admin@admin.com",
+  "password": "welcome"
+}
+
+{
+   "name": "Mohit Store",
+   "email": "mohit@gmail.com",
+   "password": "mohit@12345"
+} 
+
+{
+  "name": "Amit Sharma",
+  "email": "amit@example.com",
+  "password": "Amit@123456"
+}
+
+*/

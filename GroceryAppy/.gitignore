@@ -1,0 +1,33 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+ 
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+ 
+# NuGet & Test Results
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+ 
+# Secrets & Environment
+.env
+appsettings.*.local.json
